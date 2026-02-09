@@ -1,0 +1,11 @@
+{
+    "firstname": "Updated Vicky",
+    "lastname": "Updated Lname",
+    "totalprice": 1000,
+    "depositpaid": false,
+    "bookingdates": {
+        "checkin": "2018-01-05",
+        "checkout": "2019-01-06"
+    },
+    "additionalneeds": "orange is the new white"
+}

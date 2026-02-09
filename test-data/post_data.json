@@ -1,0 +1,11 @@
+{
+    "firstname": "alpha",
+    "lastname": "four",
+    "totalprice": 199,
+    "depositpaid": true,
+    "bookingdates": {
+        "checkin": "2020-01-03",
+        "checkout": "2021-01-04"
+    },
+    "additionalneeds": "test in avanger 2"
+}
